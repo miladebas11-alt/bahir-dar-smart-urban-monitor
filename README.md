@@ -9,7 +9,8 @@ Building AI course project
 An AI-powered project idea that helps identify possible unauthorized construction in Bahir Dar by analyzing construction images and approved urban plans.
 
 
-Background
+
+## Background
 
 
 Unplanned construction can affect roads, public spaces, drainage systems, and the development of a city.
@@ -21,7 +22,8 @@ Monitoring construction activities manually can be difficult and time-consuming.
 My motivation is to explore how Artificial Intelligence can help urban regulation officers identify possible construction violations more efficiently and support better city development.
 
 
-How is it used?
+
+## How is it used?
 
 
 The proposed system would work as follows:
@@ -49,7 +51,7 @@ Officers review the results and make the final decisions.
 The system would support urban regulation officers and city planners. It would not replace human judgment.
 
 
-Data sources and AI methods
+## Data sources and AI methods
 
 
 Data sources
@@ -93,7 +95,8 @@ Data Analysis
 
 
 
-Challenges
+
+## Challenges
 
 
 
@@ -118,7 +121,8 @@ Human experts must verify possible violations before taking action.
 
 
 
-What next?
+
+## What next?
 
 
 
@@ -143,7 +147,8 @@ Explore expanding the project to other Ethiopian cities.
 
 
 
-Acknowledgments
+
+## Acknowledgments
 
 
 
