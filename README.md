@@ -1,11 +1,10 @@
-Bahir Dar Smart Urban Monitor
+# Bahir Dar Smart Urban Monitor
 
 
 Building AI course project
 
 
-Summary
-
+## Summary
 
 An AI-powered project idea that helps identify possible unauthorized construction in Bahir Dar by analyzing construction images and approved urban plans.
 
